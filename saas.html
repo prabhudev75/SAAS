@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cloudify – SaaS Platform</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #e5e7eb;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background: #020617;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 80px;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #e5e7eb;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .nav-btn {
+            padding: 8px 16px;
+            border: 1px solid #38bdf8;
+            background: transparent;
+            color: #38bdf8;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 520px;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #cbd5f5;
+            margin-bottom: 30px;
+        }
+
+        .btn-primary {
+            background: #38bdf8;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            color: #020617;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1px solid #38bdf8;
+            padding: 12px 24px;
+            border-radius: 8px;
+            color: #38bdf8;
+            margin-left: 10px;
+            cursor: pointer;
+        }
+
+        /* Hero Box */
+        .hero-box {
+            background: #020617;
+            padding: 30px;
+            border-radius: 14px;
+            width: 260px;
+        }
+
+        .hero-box p {
+            font-size: 24px;
+            color: #38bdf8;
+            margin: 15px 0;
+        }
+
+        .progress {
+            background: #1e293b;
+            height: 8px;
+            border-radius: 5px;
+        }
+
+        .progress span {
+            display: block;
+            width: 75%;
+            height: 100%;
+            background: #38bdf8;
+        }
+
+        /* Features */
+        .features {
+            padding: 80px;
+            text-align: center;
+        }
+
+        .feature-cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #020617;
+            padding: 30px;
+            width: 260px;
+            border-radius: 14px;
+        }
+
+        /* Pricing */
+        .pricing {
+            padding: 80px;
+            text-align: center;
+        }
+
+        .pricing-cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .price-card {
+            background: #020617;
+            padding: 30px;
+            width: 260px;
+            border-radius: 14px;
+        }
+
+        .price {
+            font-size: 30px;
+            color: #38bdf8;
+            margin: 15px 0;
+        }
+
+        .active {
+            border: 2px solid #38bdf8;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 60px;
+            text-align: center;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">Cloudify</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+            <button class="nav-btn">Login</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Grow Your Business<br>With Smart SaaS Tools</h1>
+            <p>
+                Cloudify helps startups and enterprises manage analytics,
+                teams, and projects with ease.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn-primary">Get Started</button>
+                <button class="btn-outline">View Demo</button>
+            </div>
+        </div>
+
+        <div class="hero-box">
+            <h3>Monthly Revenue</h3>
+            <p>₹1,20,000</p>
+            <div class="progress">
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features">
+        <h2>Our Features</h2>
+
+        <div class="feature-cards">
+            <div class="card">
+                <h3>Smart Analytics</h3>
+                <p>Track business performance in real time.</p>
+            </div>
+
+            <div class="card">
+                <h3>Team Management</h3>
+                <p>Collaborate with your team efficiently.</p>
+            </div>
+
+            <div class="card">
+                <h3>Secure Cloud</h3>
+                <p>Your data is protected with top security.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing">
+        <h2>Pricing Plans</h2>
+
+        <div class="pricing-cards">
+            <div class="price-card">
+                <h3>Free</h3>
+                <p class="price">₹0</p>
+                <p>For beginners</p>
+                <button class="btn-primary">Choose</button>
+            </div>
+
+            <div class="price-card active">
+                <h3>Pro</h3>
+                <p class="price">₹999</p>
+                <p>For startups</p>
+                <button class="btn-primary">Choose</button>
+            </div>
+
+            <div class="price-card">
+                <h3>Enterprise</h3>
+                <p class="price">₹2999</p>
+                <p>For large teams</p>
+                <button class="btn-primary">Choose</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Get in Touch</h2>
+        <p>Email: <a href="mailto:pdev41804@gmail.com">pdev41804@gmail.com</a></p>
+        <p>Phone: +91 63834 33939</p>
+    </section>
+
+</body>
+</html>
